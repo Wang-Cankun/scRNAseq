@@ -1,0 +1,3 @@
+- use R seurat to do data analysis
+- for output figures, in PNG format, 300 ppi, Nature publication level
+- use targets R package for version management

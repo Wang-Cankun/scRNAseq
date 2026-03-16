@@ -1,0 +1,47 @@
+# R environment
+.Rproj.user
+.Rhistory
+.Rdata
+.RData
+.httr-oauth
+.Renviron
+*.Rproj
+
+# targets pipeline cache (tracked by _targets/.gitignore)
+# Only _targets/meta/meta is committed for reproducibility
+_targets/objects/
+_targets/scratch/
+_targets/workspaces/
+_targets/meta/process
+_targets/meta/progress
+_targets/user/
+
+# Raw data (too large for git; see README for download instructions)
+data/
+
+# renv
+renv/library/
+renv/staging/
+renv/sandbox/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node (report generator)
+node_modules/
+
+# Editor
+.vscode/
+*.swp
+*.swo
+*~
+
+# Generated reports (reproducible from code)
+output/*.docx
+output/*.pdf
+output/~$*
+
+# Claude Code
+.claude/
+docs/superpowers/

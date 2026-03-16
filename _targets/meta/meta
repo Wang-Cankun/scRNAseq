@@ -1,0 +1,39 @@
+name|type|data|command|depend|seed|path|time|size|bytes|format|repository|iteration|parent|children|seconds|warnings|error
+raw_ctrl|stem|b18b07f1e6bdcccf|8087c9e26a36bff7|64d76dace6615dac|767563720||t20528.6944145569s|s19964753b|19964753|rds|local|vector|||9.412|package ‘Seurat’ was built under R version 4.4.3. package ‘SeuratObject’ was built under R version 4.4.3. package ‘Rcpp’ was built under R version 4.4.3. package ‘ggplot2’ was built under R version 4.4.3|
+raw_stim|stem|7f3a74adc18715f9|d1a88bca49bdb7c4|64d76dace6615dac|415987360||t20528.6945330705s|s20180316b|20180316|rds|local|vector|||6.498||
+qc_ctrl|stem|de1b42fa9f4b55b8|72fcb1112c18060f|344850340eda6a5f|745971790||t20528.6945785071s|s20065120b|20065120|rds|local|vector|||0.192||
+qc_stim|stem|a410e1fcc8059b89|14aa952f66e02aba|6d06b247aea9c365|-1310564697||t20528.6946244649s|s20281524b|20281524|rds|local|vector|||0.079||
+filtered_ctrl|stem|023581b74fb88721|87e54be3362cbcee|c3cf897fe77d0e29|1042965560||t20528.6946726341s|s20064001b|20064001|rds|local|vector|||0.372||
+fig_qc_violin_ctrl|stem|e11558f2c3126657|f7f9c69defb27d6c|87d6f13928f6d99f|-326326448||t20528.694684523s|s89b|89|rds|local|vector|||0.598|Default search for 'data' layer in 'RNA' assay yielded no results; utilizing 'counts' layer instead.|
+filtered_stim|stem|17499e68b76e48b3|d6fdca53e72b31a4|8db335ba8a74f2a2|-379035636||t20528.694729367s|s20277204b|20277204|rds|local|vector|||0.18||
+fig_qc_violin_stim|stem|e1f723699fc71045|d1a94a08c3690e2c|0c48ecabce91d1dd|-2003462190||t20528.6947363398s|s89b|89|rds|local|vector|||0.437|Default search for 'data' layer in 'RNA' assay yielded no results; utilizing 'counts' layer instead.|
+fig_qc_scatter|stem|1e7ebe9ebbccb598|f9027873dc095c4c|cb4a619f9ff0fd9f|-986664799||t20528.6947438833s|s85b|85|rds|local|vector|||0.276||
+merged|stem|ac212183354d7d8a|bc1aa26bf18c8477|11ab69b663e71e0e|-1663946113||t20528.6948382366s|s40302649b|40302649|rds|local|vector|||0.647||
+normalized|stem|52abfc6a9570eeb7|a85a32499cead3b4|cdd8c35207af47b7|-651487341||t20528.6952053673s|s127642290b|127642290|rds|local|vector|||15.637||
+load_sample|function|f9dcaf8c2aa3f641
+nature_theme|function|8d379302aa667060
+integrate_harmony|function|139d32dd283d5273
+merge_samples|function|5c5b861a70f4a641
+filter_cells|function|6624572ec7213bf4
+save_figure|function|3e50d570b6ddbea4
+cluster_cells|function|ae64ccd81fd20d71
+annotate_cell_types|function|b1f283b8533c5250
+normalize_and_pca|function|17d796f0a42b9a8d
+add_qc_metrics|function|820946fe885e3b38
+plot_umap_cluster|function|2ce4c0c798323f95
+plot_celltype_proportions|function|770c87a01e523d1e
+plot_qc_scatter|function|0ebdf53cbd9ace52
+plot_umap_condition|function|35d0d8e452e0fd14
+plot_feature_plots|function|712aeddd754075db
+plot_umap_celltype|function|e3ca7a18cd97d192
+plot_qc_violin|function|a352c6153c1bbfaf
+plot_dotplot_markers|function|d6a403fbf09e6757
+integrated|stem|02e12f39785f881e|363c2416a41e24f8|d3e6fcf6b3e9933f|1078549442||t20528.6963508145s|s135784274b|135784274|rds|local|vector|||13.293||
+clustered|stem|ad5333939982296b|9f7161278553ed0a|784ebebd8c5a204a|-464951606||t20528.696905541s|s144712570b|144712570|rds|local|vector|||29.436|package ‘future’ was built under R version 4.4.3. The default method for RunUMAP has changed from calling Python UMAP via reticulate to the R-native UWOT using the cosine metric To use Python UMAP via reticulate, set umap.method to 'umap-learn' and metric to 'correlation' This message will be shown once per session|
+annotated|stem|96307dbac258e174|168b5287444eb049|51d8cdbc4d0752a0|1560732101||t20528.6971262537s|s144732894b|144732894|rds|local|vector|||0.244||
+fig_dotplot|stem|5324f73dbbbab162|61e4dda5dc998fe9|a58bd377ebf21636|858867250||t20528.6971496074s|s90b|90|rds|local|vector|||0.532||
+fig_proportions|stem|50b0fcc7014be058|59cded8fdd63b800|0c3b86e1e7f7132d|-1218386022||t20528.6971695729s|s95b|95|rds|local|vector|||0.158||
+fig_features|stem|b6d86a13263fe531|9d995713b60ed9b1|bba8f21e12b0101a|-860558390||t20528.6972036636s|s87b|87|rds|local|vector|||1.538||
+fig_umap_cluster|stem|5b6bc82b5228a8fb|ab4f55448719edcb|a1926e2eeb066522|821603825||t20528.6972221327s|s87b|87|rds|local|vector|||0.418||
+fig_umap_condition|stem|3d5d2db2c4e99c82|55e2bff5ef238df8|4c93a7285e6843bd|-890974067||t20528.6972438625s|s89b|89|rds|local|vector|||0.479||
+fig_umap_celltype|stem|99ca6f19b914a367|a78d64701e77f938|7bbde848258812dd|1210528050||t20528.6972657807s|s88b|88|rds|local|vector|||0.488||
